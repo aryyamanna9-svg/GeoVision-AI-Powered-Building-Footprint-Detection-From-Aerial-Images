@@ -144,21 +144,21 @@ Aerial image and its ground-truth mask (crop of an Austin image):
 
 One training batch after patching and augmentation (top: images, bottom: masks). Image and mask line up, which is what this check confirms:
 
-![Training batch](asset/training_batch_check.png)
+![Training batch](assets/training_batch_check.png)
 
 ---
 
 ## Result images (reference)
 
-All images are stored in the [`asset/`](asset/) folder.
+All images are stored in the [`assets/`](assets/) folder.
 
 | File | What it shows |
 |---|---|
-| [`training_curves.png`](asset/training_curves.png) | Training and validation loss, and validation IoU and Dice, over 30 epochs |
-| [`predictions.png`](asset/predictions.png) | Original patch, ground truth and U-Net prediction (3 validation samples) |
-| [`predictions_8_samples.png`](asset/predictions_8_samples.png) | Same comparison for 8 validation samples, including forest, river and dense urban patches |
-| [`sample_image_and_mask.png`](asset/sample_image_and_mask.png) | An Inria aerial image next to its ground-truth building mask |
-| [`training_batch_check.png`](asset/training_batch_check.png) | One training batch after patching and augmentation (images above, masks below) |
+| [`training_curves.png`](assets/training_curves.png) | Training and validation loss, and validation IoU and Dice, over 30 epochs |
+| [`predictions.png`](assets/predictions.png) | Original patch, ground truth and U-Net prediction (3 validation samples) |
+| [`predictions_8_samples.png`](assets/predictions_8_samples.png) | Same comparison for 8 validation samples, including forest, river and dense urban patches |
+| [`sample_image_and_mask.png`](assets/sample_image_and_mask.png) | An Inria aerial image next to its ground-truth building mask |
+| [`training_batch_check.png`](assets/training_batch_check.png) | One training batch after patching and augmentation (images above, masks below) |
 
 ## Method details
 
