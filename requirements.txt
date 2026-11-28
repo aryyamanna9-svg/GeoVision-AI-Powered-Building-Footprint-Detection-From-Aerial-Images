@@ -1,0 +1,7 @@
+kagglehub
+matplotlib
+numpy
+pandas
+Pillow
+torch
+torchvision
