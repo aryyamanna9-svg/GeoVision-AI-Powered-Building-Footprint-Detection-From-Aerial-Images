@@ -42,7 +42,7 @@ Dice and F1 are identical for binary masks (same formula).
 
 Training and validation loss fall together and stay close, so the model is not overfitting. IoU was still rising slowly at epoch 30.
 
-![Training curves](asset/training_curves.png)
+![Training curves](assets/training_curves.png)
 
 *Left: training and validation loss. Right: validation IoU and Dice per epoch.*
 
@@ -50,11 +50,11 @@ Training and validation loss fall together and stay close, so the model is not o
 
 Each row: original patch, ground-truth mask, U-Net prediction (validation patches, threshold 0.5).
 
-![Predictions](asset/predictions.png)
+![Predictions](assets/predictions.png)
 
 More samples, including a forest patch, a river patch and a dense urban block:
 
-![Predictions, 8 samples](asset/predictions_8_samples.png)
+![Predictions, 8 samples](assets/predictions_8_samples.png)
 
 ### What the model does well and where it fails
 
@@ -140,7 +140,7 @@ flowchart TD
 
 Aerial image and its ground-truth mask (crop of an Austin image):
 
-![Image and mask](asset/sample_image_and_mask.png)
+![Image and mask](assets/sample_image_and_mask.png)
 
 One training batch after patching and augmentation (top: images, bottom: masks). Image and mask line up, which is what this check confirms:
 
