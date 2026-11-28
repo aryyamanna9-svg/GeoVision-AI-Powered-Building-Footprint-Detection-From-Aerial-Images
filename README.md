@@ -9,6 +9,32 @@ Final-year B.Tech project, Department of Computer Science & Engineering (AI), Br
 
 ---
 
+## Table of contents
+
+- [Results at a glance](#results-at-a-glance)
+    - [Training progress](#training-progress)
+    - [Sample predictions](#sample-predictions)
+    - [What the model does well and where it fails](#what-the-model-does-well-and-where-it-fails)
+- [Workflow](#workflow)
+    - [1. End-to-end pipeline](#1-end-to-end-pipeline)
+    - [2. Image preprocessing (what happens to every patch)](#2-image-preprocessing-what-happens-to-every-patch)
+    - [3. U-Net architecture](#3-u-net-architecture)
+    - [4. Prediction on a new image](#4-prediction-on-a-new-image)
+    - [Example data](#example-data)
+- [Result images (reference)](#result-images-reference)
+- [Method details](#method-details)
+- [Dataset](#dataset)
+- [Repository structure](#repository-structure)
+- [How to run](#how-to-run)
+    - [Local setup](#local-setup)
+- [Trained model weights](#trained-model-weights)
+    - [Load the model](#load-the-model)
+- [Limitations](#limitations)
+- [References](#references)
+- [License](#license)
+
+---
+
 ## Results at a glance
 
 Evaluated on 25 validation images (1,666 patches) never used for training. Best checkpoint: epoch 29 of 30.
