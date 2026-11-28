@@ -42,7 +42,7 @@ Dice and F1 are identical for binary masks (same formula).
 
 Training and validation loss fall together and stay close, so the model is not overfitting. IoU was still rising slowly at epoch 30.
 
-![Training curves](assets/training_curves.png)
+![Training curves](assets/training_curves.png.png)
 
 *Left: training and validation loss. Right: validation IoU and Dice per epoch.*
 
@@ -50,7 +50,7 @@ Training and validation loss fall together and stay close, so the model is not o
 
 Each row: original patch, ground-truth mask, U-Net prediction (validation patches, threshold 0.5).
 
-![Predictions](assets/predictions.png)
+![Predictions](assets/predictions.png.png)
 
 More samples, including a forest patch, a river patch and a dense urban block:
 
@@ -140,11 +140,11 @@ flowchart TD
 
 Aerial image and its ground-truth mask (crop of an Austin image):
 
-![Image and mask](assets/sample_image_and_mask.png)
+![Image and mask](assets/sample_image_and_mask.png.png)
 
 One training batch after patching and augmentation (top: images, bottom: masks). Image and mask line up, which is what this check confirms:
 
-![Training batch](assets/training_batch_check.png)
+![Training batch](assets/training_batch_check.png.png)
 
 ---
 
@@ -154,11 +154,11 @@ All images are stored in the [`assets/`](assets/) folder.
 
 | File | What it shows |
 |---|---|
-| [`training_curves.png`](assets/training_curves.png) | Training and validation loss, and validation IoU and Dice, over 30 epochs |
-| [`predictions.png`](assets/predictions.png) | Original patch, ground truth and U-Net prediction (3 validation samples) |
+| [`training_curves.png.png`](assets/training_curves.png.png) | Training and validation loss, and validation IoU and Dice, over 30 epochs |
+| [`predictions.png.png`](assets/predictions.png.png) | Original patch, ground truth and U-Net prediction (3 validation samples) |
 | [`predictions_8_samples.png`](assets/predictions_8_samples.png) | Same comparison for 8 validation samples, including forest, river and dense urban patches |
-| [`sample_image_and_mask.png`](assets/sample_image_and_mask.png) | An Inria aerial image next to its ground-truth building mask |
-| [`training_batch_check.png`](assets/training_batch_check.png) | One training batch after patching and augmentation (images above, masks below) |
+| [`sample_image_and_mask.png.png`](assets/sample_image_and_mask.png.png) | An Inria aerial image next to its ground-truth building mask |
+| [`training_batch_check.png.png`](assets/training_batch_check.png.png) | One training batch after patching and augmentation (images above, masks below) |
 
 ## Method details
 
@@ -186,12 +186,12 @@ All images are stored in the [`assets/`](assets/) folder.
 ├── GeoVision_UNet_Kaggle.ipynb   # full pipeline: data, patching, U-Net, training, evaluation
 ├── weights/
 │   └── unet_best.pth             # trained model (stored with Git LFS, see below)
-├── asset/                       # result images used in this README
-│   ├── training_curves.png
-│   ├── predictions.png
+├── assets/                       # result images used in this README
+│   ├── training_curves.png.png
+│   ├── predictions.png.png
 │   ├── predictions_8_samples.png
-│   ├── sample_image_and_mask.png
-│   └── training_batch_check.png
+│   ├── sample_image_and_mask.png.png
+│   └── training_batch_check.png.png
 ├── requirements.txt
 └── README.md
 ```
